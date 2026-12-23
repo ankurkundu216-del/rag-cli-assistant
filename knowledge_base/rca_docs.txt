@@ -1,0 +1,11 @@
+﻿RCA Docs - Severity Levels
+SEV-1 indicates a full outage or data risk, SEV-2 indicates degraded core functionality, and SEV-3 indicates a minor bug with a workaround.
+
+RCA Docs - Timelines
+A draft RCA is due within 48 hours of mitigation. Final post-mortem action items are completed within 5 business days.
+
+RCA Docs - Required Sections
+Every RCA includes timeline (UTC/IST), customer impact, root cause, contributing factors, detection gaps, and preventive fixes.
+
+RCA Docs - Blameless Culture
+RCAs focus on systemic safeguards, alerts, and runbooks rather than blaming individuals.

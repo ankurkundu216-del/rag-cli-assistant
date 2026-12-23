@@ -1,0 +1,11 @@
+﻿Tech Docs - Git & Reviews
+Use short-lived feature branches with at least one peer review and passing CI checks before merging to main.
+
+Tech Docs - APIs & Errors
+Validate inputs at boundaries, return consistent error payloads, and attach request IDs for tracing.
+
+Tech Docs - Logging & Secrets
+Emit structured logs and latency metrics. Never log API keys, tokens, credentials, or raw PII.
+
+Tech Docs - RAG & Embeddings
+Store source filename and chunk index with every vector. Normalize embeddings before computing cosine similarity.

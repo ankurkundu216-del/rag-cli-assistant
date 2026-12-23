@@ -1,0 +1,14 @@
+﻿Leave Policy - Casual Leave
+Employees get 12 days of casual leave per year. Casual leave should be requested at least 1 day in advance.
+
+Leave Policy - Earned Leave
+Employees accrue 1.5 days of earned leave per month (18 days per year). Up to 30 unused days can carry over to the next year.
+
+Leave Policy - Sick Leave
+Employees get 10 days of paid sick leave per year. A medical certificate is required if absence exceeds 2 consecutive days.
+
+Leave Policy - Parental Leave
+Maternity leave is 26 weeks of paid leave. Paternity leave is 10 working days and must be used within 3 months of birth.
+
+Leave Policy - Applying for Leave
+Requests are submitted in the HR portal for manager approval. Unapproved absences over 3 days may be treated as loss of pay.

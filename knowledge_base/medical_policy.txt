@@ -1,0 +1,11 @@
+﻿Medical Policy - Coverage
+Group health insurance covers the employee, spouse, and up to two dependent children from the joining date.
+
+Medical Policy - Cashless Claims
+Cashless treatment is available at network hospitals with the policy e-card. Planned admissions require prior authorization.
+
+Medical Policy - Reimbursements
+Out-of-network claims require itemized bills, discharge summary, and prescriptions within 30 days of discharge.
+
+Medical Policy - Preventive Checkups
+An annual preventive health checkup is reimbursed up to the plan limit once per policy year.

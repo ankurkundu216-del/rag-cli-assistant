@@ -1,0 +1,11 @@
+﻿HR Docs - Working Hours
+Core collaboration hours are 10:00 AM to 4:00 PM local time. Hybrid and remote schedules follow team agreements.
+
+HR Docs - Probation Period
+New hires have a 90-day probation period reviewed on deliverables, code quality, and communication.
+
+HR Docs - Equipment & Security
+Laptops and required accessories are issued on Day 1. Lost or stolen hardware must be reported to IT immediately.
+
+HR Docs - Code of Conduct
+Zero tolerance applies to harassment or undisclosed conflicts of interest. Confidentiality obligations continue after exit.

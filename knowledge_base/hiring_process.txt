@@ -1,0 +1,11 @@
+﻿Hiring Process - Resume Screening
+Recruiters review applications against core role requirements within 5 business days. Candidates receive an email update after screening.
+
+Hiring Process - Technical Assessment
+Roles include a coding, system design, or take-home task scoped to the seniority level. Submissions are evaluated on correctness, clarity, and trade-offs.
+
+Hiring Process - Panel Interviews
+Shortlisted candidates complete two panel rounds covering algorithms, past projects, and cross-team collaboration.
+
+Hiring Process - Offer & Onboarding
+Compensation review and background verification happen before the formal offer. Start dates are typically coordinated on Mondays.

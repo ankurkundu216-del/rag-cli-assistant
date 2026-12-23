@@ -1,0 +1,11 @@
+﻿Travel Expense - Pre-Approval
+Manager approval is required before booking flights, trains, or multi-night hotel stays.
+
+Travel Expense - Transport & Lodging
+Book economy class for flights and trains. Hotels must stay within approved city rate caps.
+
+Travel Expense - Meals & Per Diem
+Submit itemized receipts for meal claims above the threshold. Alcohol and mini-bar charges are non-reimbursable.
+
+Travel Expense - Filing Deadline
+Expense reports with receipts must be submitted within 15 days after returning from travel.
